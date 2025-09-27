@@ -1,0 +1,54 @@
+# Proyecto: Ejercicios de Algoritmos en HTML y JavaScript SENA
+
+Este proyecto contiene **14 ejercicios de algoritmos** resueltos en **HTML y JavaScript básico**, diseñados para ser ejecutados en un navegador web.
+
+---
+
+## Estructura del proyecto
+
+El proyecto está organizado en archivos separados para cada ejercicio:
+
+Cada archivo `.html` contiene la interfaz básica y cada archivo `.js` contiene la lógica correspondiente al ejercicio.
+
+---
+
+## Contenido de los ejercicios
+
+1. **Pasajes Megabus:** Calcula cuántos pasajes puede comprar un usuario según el saldo de su tarjeta y alerta si quedan menos de 2.  
+2. **Número mayor que 0:** Verifica si un número ingresado es mayor que 0.  
+3. **Número mayor que 0 y par/impar:** Evalúa si un número es mayor que 0 y si es par o impar.  
+4. **Clase de Aerolínea:** Determina la clase del viajero (Ejecutiva, Normal, Económica) según sus puntos.  
+5. **Intercambio de valores:** Intercambia dos números si el primero es mayor que el segundo.  
+6. **Nota final de un estudiante:** Calcula la nota final con porcentajes de parciales y examen final y verifica si aprueba.  
+7. **Pago mensual de un vendedor:** Calcula el sueldo bruto, impuesto y sueldo neto de un vendedor según autos vendidos.  
+8. **Máximo, mínimo y promedio:** Calcula el máximo, mínimo y promedio de tres números.  
+9. **Estado del estudiante:** Determina si la nota es EXCELENTE, BUENO, REGULAR o DEFICIENTE.  
+10. **Mejor y peor rendimiento:** Calcula la nota de 3 estudiantes y determina quién obtuvo mejor y peor rendimiento.  
+11. **Asignación de equipo:** Asigna un jugador a un equipo según su edad.  
+12. **Intercambio de tres números:** Intercambia tres números si el segundo es mayor que el primero y tercero.  
+13. **Monitor universitario:** Determina si un estudiante puede ser monitor según promedio y antecedentes disciplinarios.  
+14. **Nivel de empleado:** Determina el nivel de un empleado según sueldo y años en la empresa.  
+
+---
+
+## Cómo ejecutar
+
+1. Clona o descarga el proyecto en tu computadora.  
+2. Abre **Visual Studio Code** (o tu editor preferido).  
+3. Haz doble clic en cualquier archivo `.html` o ábrelo en el navegador.  
+4. Ingresa los datos solicitados y haz clic en el botón correspondiente para ver los resultados.  
+
+---
+
+## Notas
+
+- Todos los ejercicios están hechos con **JavaScript básico**, sin usar funciones externas como `Math`.  
+- Cada ejercicio es independiente, con su propio archivo `.html` y `.js`.  
+- El estilo es **simple y claro**, ideal para fines educativos y para practicar lógica de programación.  
+
+---
+
+## Autor
+
+- Alexa Ivannova Bautista Ramirez 
+- Fecha: 27/09/2025
